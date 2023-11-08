@@ -11,6 +11,11 @@
 * [Princípio de Responsabilidade Única][unica]
 * [Princípio Aberto/Fechado][aberto/fechado]
 * [Princípio de Substituição de Liskov][liskov]
+# [[Framework]]
+* [Java Collections Framework][collections]
+* [Motivo da Escolha][motivo]
+* [Exemplos de Uso][exemplos]
+* [Vantagens e Desvantagens][vantEDesv]
 
 [home]: https://github.com/dwarcy/SpaceInvaders/wiki
 [oqueé]: https://github.com/dwarcy/SpaceInvaders/wiki#o-que-%C3%A9
@@ -23,3 +28,7 @@
 [unica]: https://github.com/dwarcy/SpaceInvaders/wiki/Princ%C3%ADpios-de-Projeto#princ%C3%ADpio-de-responsabilidade-%C3%BAnica
 [aberto/fechado]: https://github.com/dwarcy/SpaceInvaders/wiki/Princ%C3%ADpios-de-Projeto#princ%C3%ADpio-abertofechado
 [liskov]: https://github.com/dwarcy/SpaceInvaders/wiki/Princ%C3%ADpios-de-Projeto#princ%C3%ADpio-de-substitui%C3%A7%C3%A3o-de-liskov
+[collections]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#java-collections-framework
+[motivo]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#motivo-da-escolha
+[exemplos]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#exemplos-de-uso
+[vantEDesv]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#vantagens-e-desvantagens
