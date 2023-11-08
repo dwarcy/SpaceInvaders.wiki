@@ -1,4 +1,4 @@
-# Home [home]
+# [home]
 * [O que é][oqueé]
 * [Funcionalidades][funcionalidades]
 # Padrões de Projeto
