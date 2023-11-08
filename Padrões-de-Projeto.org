@@ -1,0 +1,35 @@
+* Padrões de Projeto
+** Factory
+ A classe =LoadAnimationStrategyFactory= é utilizada para criar as animações das entidades nave, tiro e inimigos. Cada entidade informa a quantidade de sprites necessárias para a sua animação e a partir disso a Factory realiza a correta instanciação do método adequado para a geração da animação correta.
+#+BEGIN_EXAMPLE
+public static LoadAnimationStrategy create(String strategy){
+        if(strategy.equals(MULTIPLE_FILE)){
+            return MultipleFilesLoadAnimationStrategy.getInstance();
+        }
+        if(strategy.equals(SINGLE_FILE)){
+            return SingleFileLoadAnimationStrategy.getInstance();
+        }
+        if(strategy.equals(ONE_IMAGE)){
+            return OneImageLoadAnimationStrategy.getInstance();
+        }
+        return null;
+    }
+#+END_EXAMPLE
+
+** Singleton
+ A classe `MultipleFilesLoadAnimationStrategy` é um exemplo de como utilizamos o Singleton. Ao declarar o constructor da classe como private, nós limitamos que a leitura e criação desse sprite seja realizado apenas uma única vez pela entidade correspondente à quantidade necessárias de arquivos a serem lidos para gerar a sprite dentro do jogo. 
+#+BEGIN_EXAMPLE
+private static MultipleFilesLoadAnimationStrategy instance;
+
+    private MultipleFilesLoadAnimationStrategy(){}
+
+    public static MultipleFilesLoadAnimationStrategy getInstance(){
+        if(instance == null)
+            instance = new MultipleFilesLoadAnimationStrategy();
+        return instance;
+    }
+// resto do código
+#+END_EXAMPLE
+
+** Strategy
+ 
