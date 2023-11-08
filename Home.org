@@ -5,7 +5,10 @@
  É por isso que nosso grupo optou por recriar esse jogo que, por ser tão icônico e tão característico, nos permitiria replicar seus principais atributos utilizando os padrões de projetos aprendidos nessa disciplina utilizando as ferramentas de criação do Java. 
 
 ** Funcionalidades: 
+[[https://github.com/dwarcy/SpaceInvaders/blob/dwarcy-patch-1/Imagem%20do%20WhatsApp%20de%202023-11-08%20%C3%A0(s)%2012.41.33_2d181737.jpg]]
 
  Nosso Space Invaders segue o padrão do jogo original. Quando o jogo é iniciado, 60 naves inimigas organizadas de forma retangular aparecem na parte superior da tela, essas naves ficam se movimento sincronizadamente do canto direito para o canto esquerdo da tela, sempre que a troca de direção ocorre o bloco de naves inimigas descem 25 pixels no eixo y e aumentam 25% sua velocidade. Na parte inferior da tela fica a nave controlada pelo usuário, que se move para a direita e esquerda quando as teclas A e D são pressionadas, respectivamente, e que atira quando a tecla ESPAÇO é pressionada. O objetivo do jogo é acertar os tiros nas naves inimigas e remover todas da tela antes que elas desçam e se aproximem demais da nave do usuário. 
  A medida que o tempo passa o jogo vai ficando progressivamente mais difícil, já que além dos inimigos ficarem mais próximos eles também ficam mais rápidos. Por esse motivo, existe a opção de aparecer uma ajuda (Buff) quando uma nave inimiga é destruída. O Buff nada mais é que um ícone que aparece no lugar onde a nave destruída estava que desce em direção à nave do jogador e que, caso o jogador consiga encostar nela, reduz a velocidade dos inimigos e levanta o bloco de naves inimigas 25 pixels para acima, afastando-as da nave do usuário ajudando assim o jogador. 
  Caso o jogador não seja bem sucedido em destruir todas as naves antes que elas cheguem perto demais, o jogo é perdido e reiniciado. Caso contrário, o jogador vence e o jogo se fecha. 
+
+[[https://github.com/dwarcy/SpaceInvaders/blob/dwarcy-patch-1/27d65f5b-ca59-445a-a84d-5fea4d7eb9d5.jpg]]
