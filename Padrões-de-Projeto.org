@@ -1,4 +1,3 @@
-* Padrões de Projeto
 ** Factory
  A classe =LoadAnimationStrategyFactory= é utilizada para criar as animações das entidades nave, tiro e inimigos. Cada entidade informa a quantidade de sprites necessárias para a sua animação e a partir disso a Factory realiza a correta instanciação do método adequado para a geração da animação correta.
 #+BEGIN_EXAMPLE
