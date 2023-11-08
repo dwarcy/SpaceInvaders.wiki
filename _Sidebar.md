@@ -19,6 +19,7 @@
 # [[Conclusão]]
 * [Lições Aprendidas][licoes]
 * [Desafios][desafios]
+# [[Autores]]
 
 [home]: https://github.com/dwarcy/SpaceInvaders/wiki
 [oqueé]: https://github.com/dwarcy/SpaceInvaders/wiki#o-que-%C3%A9
