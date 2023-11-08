@@ -16,6 +16,9 @@
 * [Motivo da Escolha][motivo]
 * [Exemplos de Uso][exemplos]
 * [Vantagens e Desvantagens][vantEDesv]
+# [[Conclusão]]
+* [Lições Aprendidas][licoes]
+* [Desafios][desafios]
 
 [home]: https://github.com/dwarcy/SpaceInvaders/wiki
 [oqueé]: https://github.com/dwarcy/SpaceInvaders/wiki#o-que-%C3%A9
@@ -32,3 +35,6 @@
 [motivo]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#motivo-da-escolha
 [exemplos]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#exemplos-de-uso
 [vantEDesv]: https://github.com/dwarcy/SpaceInvaders/wiki/Framework#vantagens-e-desvantagens
+[licoes]: https://github.com/dwarcy/SpaceInvaders/wiki/Conclus%C3%A3o#li%C3%A7%C3%B5es-aprendidas
+[desafios]: https://github.com/dwarcy/SpaceInvaders/wiki/Conclus%C3%A3o#desafios
+
