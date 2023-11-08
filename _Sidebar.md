@@ -1,6 +1,4 @@
 # Home
-* [[Home]]
-* [[Introdução]][[]]
-* [[Padrões de Projeto]]
-* [[Princípios de Projeto]]
+* [[O que é:]]
 # Padrões de Projeto
+# Princípios de Projeto
