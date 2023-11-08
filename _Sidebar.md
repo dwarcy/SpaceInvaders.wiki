@@ -1,7 +1,7 @@
 # [Home]
 * [O que é][oqueé]
 * [Funcionalidades][funcionalidades]
-# Padrões de Projeto
+# [[Padrões de Projeto]]
 # Princípios de Projeto
 
 [home]: https://github.com/dwarcy/SpaceInvaders/wiki
