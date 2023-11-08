@@ -26,3 +26,5 @@
 
 ** Vantagens e Desvantagens
   As vantagens óbvias de se utilizar do framework =Java Collections= é a agilidade e a praticidade com que conjuntos de tipos específicos de dados podem ser trabalhados e manipulados, além de aumentar a reusabilidade do código utilizado em um projeto. 
+  Em nossa experiência, não tivemos experiências negativas com o uso da Collections. Apesar de existir pontos negativos ao utilizar essa framework, dentro do nosso projeto só conseguimos usufruir de ferramentas que auxiliaram no desenvolvimento do nosso jogo. 
+  
