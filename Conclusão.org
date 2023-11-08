@@ -1,4 +1,4 @@
 ** Lições Aprendidas
-
+  Utilizando os diferentes padrões de projeto e princípios SOLID, concluímos que a implementação desses algoritmos foi essencial para deixar o código do jogo mais simples, mais desacoplado e de mais fácil compreensão, permitindo a adição de possíveis novas funcionalidades sem grandes dificuldades. Ao compreender o propósito do projeto, seu funcionamento e quais tecnologias ele utilizará, a adição dos padrões de projeto pode se tornar uma arma poderosa durante o desenvolvimento e, principalmente após a conclusão das etapas iniciais, garantir um controle e manutenção do código muito mais simplificado e passível a possíveis modificações e adições futuras.
 
 ** Desafios
